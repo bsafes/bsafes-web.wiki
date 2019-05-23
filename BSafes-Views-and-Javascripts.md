@@ -1,27 +1,27 @@
 This page lists the views and associated javascripts.
 ### List of Views
-* Home
-* Sign Up and Sign In
+* [Home](https://github.com/bsafes/bsafes-web/wiki/Home-View)
+* [Sign Up and Sign In](https://github.com/bsafes/bsafes-web/wiki/Sing-Up-and-Sign-In)
 * Email Sign Up
 * Reset Email Password
-* Create Your Key
-* Enter Key
-* Your Personal Workspace
-* Teams
-* A Team Workspace
-* A Page
-* A Folder
-* A Folder Page
-* A Box
-* A Notebook
-* A Notebook Page
-* A Diary
-* A Diary Page
-* Managed Members
+* [Create Your Key](https://github.com/bsafes/bsafes-web/wiki/Create-Your-Key-View)
+* [Enter Key](https://github.com/bsafes/bsafes-web/wiki/Enter-Key-View)
+* [Your Personal Workspace](https://github.com/bsafes/bsafes-web/wiki/Personal-Workspace-View)
+* [Teams](https://github.com/bsafes/bsafes-web/wiki/Teams-View)
+* [A Team Workspace](https://github.com/bsafes/bsafes-web/wiki/Team-Workspace-View)
+* [A Page](https://github.com/bsafes/bsafes-web/wiki/Page-View)
+* [A Folder](https://github.com/bsafes/bsafes-web/wiki/Folder-View)
+* [A Folder Page](https://github.com/bsafes/bsafes-web/wiki/Folder-Page-View)
+* [A Box](https://github.com/bsafes/bsafes-web/wiki/Box-View)
+* [A Notebook](https://github.com/bsafes/bsafes-web/wiki/Notebook-View)
+* [A Notebook Page](https://github.com/bsafes/bsafes-web/wiki/Notebook-Page-View)
+* [A Diary](https://github.com/bsafes/bsafes-web/wiki/Diary-View)
+* [A Diary Page](https://github.com/bsafes/bsafes-web/wiki/Diary-Page-View)
+* [Managed Members](https://github.com/bsafes/bsafes-web/wiki/Managed-Members-View)
 * Managed Member Sign In
-* Team Members
-* Activities
-* Trash Box
+* [Team Members](https://github.com/bsafes/bsafes-web/wiki/Team-Members-View)
+* [Activities](https://github.com/bsafes/bsafes-web/wiki/Activities-View)
+* [Trash Box](https://github.com/bsafes/bsafes-web/wiki/Trash-Box-View)
 * Trial Members
 
 ***
