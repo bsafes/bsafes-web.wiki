@@ -1,0 +1,1 @@
+![diaryView.png](http://www.imareader.com/bsafes/diaryView.png)
