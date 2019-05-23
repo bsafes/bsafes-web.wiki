@@ -1,0 +1,1 @@
+![teamWorkspaceView.png](http://www.imareader.com/bsafes/teamWorkspaceView.png)
