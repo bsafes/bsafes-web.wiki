@@ -17,6 +17,7 @@ This page lists the views and associated javascripts.
 * A Notebook Page
 * A Diary
 * A Diary Page
+* Managed Members
 * Managed Member Sign In
 * Team Members
 * Activities
