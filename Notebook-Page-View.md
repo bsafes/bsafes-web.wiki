@@ -1,0 +1,1 @@
+![notebookPageView.png](http://www.imareader.com/bsafes/notebookPageView.png)
