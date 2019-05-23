@@ -1,0 +1,1 @@
+![enterKeyView.png](http://www.imareader.com/bsafes/enterKeyView.png)
