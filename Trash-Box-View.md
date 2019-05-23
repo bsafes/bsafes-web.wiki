@@ -1,0 +1,1 @@
+![trashBoxView.png](http://www.imareader.com/bsafes/trashBoxView.png)
