@@ -1,0 +1,1 @@
+![activitiesView.png](http://www.imareader.com/bsafes/activitiesView.png)
